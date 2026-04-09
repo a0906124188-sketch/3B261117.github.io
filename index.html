@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鄭楷諺 | Kai-Yan Zheng</title>
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --text-dark: #333;
+            --text-gray: #666;
+            --bg-light: #f4f7f9;
+        }
+
+        body {
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-light);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .resume-container {
+            background: white;
+            width: 1000px;
+            max-width: 100%;
+            display: flex;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* 左側欄位 */
+        .sidebar {
+            width: 30%;
+            background-color: #fff;
+            padding: 40px 30px;
+            border-right: 1px solid #eee;
+        }
+
+        .name { font-size: 2rem; font-weight: bold; margin-bottom: 5px; }
+        .title { font-size: 0.9rem; color: var(--text-gray); margin-bottom: 30px; }
+
+        .contact-info { margin-bottom: 30px; font-size: 0.85rem; }
+        .contact-item { margin-bottom: 10px; display: flex; }
+        .contact-label { width: 40px; color: var(--primary-blue); font-weight: bold; }
+        .contact-value { flex: 1; word-break: break-all; }
+
+        .section-title {
+            color: var(--primary-blue);
+            font-size: 1rem;
+            font-weight: bold;
+            margin: 25px 0 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .tag {
+            background: #eef6ff;
+            color: var(--primary-blue);
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        /* 右側欄位 */
+        .main-content {
+            width: 70%;
+            padding: 40px 40px;
+        }
+
+        .content-section { margin-bottom: 35px; }
+        .content-title {
+            color: var(--primary-blue);
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .content-body { font-size: 0.95rem; line-height: 1.7; color: var(--text-dark); }
+        
+        .sub-header { font-weight: bold; margin-top: 10px; display: flex; justify-content: space-between; }
+        .status { color: var(--text-gray); font-weight: normal; font-size: 0.85rem; }
+
+        ul { padding-left: 20px; margin-top: 10px; }
+        li { margin-bottom: 8px; }
+
+        @media (max-width: 768px) {
+            .resume-container { flex-direction: column; }
+            .sidebar, .main-content { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <div class="sidebar">
+            <div class="name">鄭楷諺</div>
+            <div class="title">勤益科技大學 學生</div>
+
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-label">電子郵件</span>
+                    <span class="contact-value">a0906124188@gmail.com</span>
+                </div>
+            </div>
+
+            <div class="section-title">技能</div>
+            <div class="skill-tags">
+                <span class="tag">Python</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">MediaPipe</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">機器學習</span>
+                <span class="tag">影像處理</span>
+                <span class="tag">Linux</span>
+            </div>
+
+            <div class="section-title">語言能力</div>
+            <div class="content-body" style="font-size: 0.85rem;">
+                中文 (母語) / 英文 (基礎閱讀)
+            </div>
+        </div>
+
+        <div class="main-content">
+            
+            <div class="content-section">
+                <div class="content-title">個人簡介</div>
+                <div class="content-body">
+                    我是勤益科技大學學生，對人工智慧、影像辨識與自動化控制領擁有濃厚興趣。具備實驗室與專題開發經驗，擅長團隊協作與問題分析，期望投身於智慧系統開發或自動化設備相關職務。
+                </div>
+            </div>
+
+            <div class="content-section">
+                <div class="content-title">學歷</div>
+                <div class="sub-header">
+                    <span>勤益科技大學</span>
+                    <span class="status">就讀中</span>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <div class="content-title">專題 / 專案</div>
+                <div class="sub-header">
+                    <span>即時手語溝通系統</span>
+                    <span class="status">2025 - 2026</span>
+                </div>
+                <div class="content-body">
+                    <ul>
+                        <li>本專題以影像辨識與序列模型為基礎，嘗試建構可即時辨識台灣手語的溝通系統。</li>
+                        <li>透過 MediaPipe 擷取手部與肢體關鍵點，再結合 BiLSTM 進行時序特徵學習，提升手語動作辨識的即時性與實用性。</li>
+                        <li>專題重點不只在模型建立，也在於如何把理論真正實作成可展示、可應用的系統成果。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <div class="content-title">其他</div>
+                <div class="content-body">
+                    <ul>
+                        <li>具備基礎硬體維護經驗，能獨立進行設備拆解與基礎故障排除。</li>
+                        <li>對新技術保持好奇心，具備快速蒐集資料並轉換為實作代碼的學習能力。</li>
+                        <li>重視開發文檔與邏輯架構，能清晰記錄專案時程與技術節點。</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
